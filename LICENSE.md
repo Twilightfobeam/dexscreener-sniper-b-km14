@@ -1,4 +1,4 @@
-# 
+# premium dexscreener sniper bot | rug-pull-detection + meme-coin-scanning is the best dexscreener sniper bot, featuring rug-pull-detection and meme-coin-scanning. Fast, smart, and
 
 
 
